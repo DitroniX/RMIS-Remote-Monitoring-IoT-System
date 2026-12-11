@@ -3,13 +3,25 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [RMIS-1 ESP8266 4CH Domoticz](RMIS-1_ESP8266_4CH_Domoticz/) | Arduino sketches. |
-| [RMIS-1 ESP8266 4CH ThingSpeak](RMIS-1_ESP8266_4CH_ThingSpeak/) | Arduino sketches. |
-| [RMIS-1 ESP8266 Board Basic Bring Up Local Test](RMIS-1_ESP8266_Board_Basic_Bring_Up_Local_Test/) | Arduino sketches. |
-| [RMIS-1 ESP8266 Example Code Solar WInd Battery Monitor](RMIS-1_ESP8266_Example_Code_Solar_WInd_Battery_Monitor/) | Arduino sketches. |
-| [RMIS-1 ESP8266 High Current Local Test](RMIS-1_ESP8266_High_Current_Local_Test/) | Arduino sketches. |
+| [RMIS-1 ESP8266 Board Basic Bring Up Local Test](RMIS-1_ESP8266_Board_Basic_Bring_Up_Local_Test/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+
+### Metering and calibration
+
+| Example or folder | What it provides |
+| --- | --- |
+| [RMIS-1 ESP8266 Example Code Solar WInd Battery Monitor](RMIS-1_ESP8266_Example_Code_Solar_WInd_Battery_Monitor/) | Exercise the solar, wind and battery monitoring example. |
+| [RMIS-1 ESP8266 High Current Local Test](RMIS-1_ESP8266_High_Current_Local_Test/) | Exercise the high-current monitoring example locally. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [RMIS-1 ESP8266 4CH Domoticz](RMIS-1_ESP8266_4CH_Domoticz/) | Use the monitoring example with Domoticz. |
+| [RMIS-1 ESP8266 4CH ThingSpeak](RMIS-1_ESP8266_4CH_ThingSpeak/) | Send example readings to a configured ThingSpeak channel. |
 <!-- /ditronix-code-index -->
 
 **RMIS ESP6288 DC Remote Monitor IoT System**
