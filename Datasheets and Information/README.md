@@ -1,3 +1,34 @@
+# RMIS Remote Monitoring datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[RMIS Remote Monitoring documentation](https://ditronix.github.io/projects/rmis/) · [Certification](../Certification/README.md)
+
+## Datasheets, manuals and reference PDFs
+
+- [Ai-Thinker ESP-12S Datasheet](Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [AMS1117 Datasheet](AMS1117%20Datasheet.pdf)
+- [MCP1703A Datasheet](MCP1703A%20Datasheet.pdf)
+
+## Board graphics and illustrations
+
+- [RMIS 12S SDK 2204-106 Connections](RMIS%2012S%20SDK%202204-106%20Connections.jpg)
+- [RMIS 12S SDK 2204-106 PCB 3D](RMIS%2012S%20SDK%202204-106%20PCB%203D.png)
+- [RMIS 12S SDK 2204-106 PCB Components](RMIS%2012S%20SDK%202204-106%20PCB%20Components.png)
+- [RMIS 12S SDK 2204-106 PCB Connections](RMIS%2012S%20SDK%202204-106%20PCB%20Connections.jpg)
+- [RMIS 12S SDK 2204-106 Schematic](RMIS%2012S%20SDK%202204-106%20Schematic.jpg)
+- [RMIS-1 2204-106 PCB](RMIS-1%202204-106%20PCB.jpg)
+
+## Other documents and files
+
+- [RMIS-1 Channel Calculations Guide - Current](RMIS-1%20Channel%20Calculations%20Guide%20-%20Current.xlsx)
+- [RMIS-1 Channel Calculations Guide - Voltage](RMIS-1%20Channel%20Calculations%20Guide%20-%20Voltage.xlsx)
+- [RMIS-1 Channel Calculations Guide](RMIS-1%20Channel%20Calculations%20Guide.xlsx)
+
+## Repository notes
+
 **RMIS ESP6288 DC Remote Monitor IoT System**
 
 ------------
@@ -15,3 +46,7 @@ Further information can be found:
 - **Shop**  https://ditronix.net/shop/
 
 Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
+
+---
+
+DitroniX · STEM technology for the community · RMIS Remote Monitoring
