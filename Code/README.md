@@ -91,3 +91,15 @@ Code/
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
 
+
+## Firmware tree
+
+```text
+Code/
+├── RMIS-1_ESP8266_4CH_Domoticz/
+├── RMIS-1_ESP8266_4CH_ThingSpeak/
+├── RMIS-1_ESP8266_Board_Basic_Bring_Up_Local_Test/
+├── RMIS-1_ESP8266_Example_Code_Solar_WInd_Battery_Monitor/
+├── RMIS-1_ESP8266_High_Current_Local_Test/
+```
+
