@@ -2,6 +2,12 @@
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/rmis/) · [Code docs](https://docs.ditronix.net/code/RMIS-Remote-Monitoring-IoT-System/) · [GitHub Wiki](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki) · [Discussions](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/discussions)
+<!-- /ditronix-guide-links -->
+
 RMIS (Remote Monitoring IoT System)  Max 60V @ 30A 4 Channel)
 
 Ideal for remote monitoring DC Voltage and Current of:

@@ -5,6 +5,16 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **RMIS Remote Monitoring**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/rmis/) · [GitHub Wiki](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki) · [Discussions](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Getting started
 
 | Example or folder | What it provides |
@@ -39,7 +49,6 @@ This folder contains RMIS Example Source Code.
   
   This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
   It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-
 
 
 Further information can be found:
@@ -102,4 +111,3 @@ Code/
 ├── RMIS-1_ESP8266_Example_Code_Solar_WInd_Battery_Monitor/
 ├── RMIS-1_ESP8266_High_Current_Local_Test/
 ```
-
