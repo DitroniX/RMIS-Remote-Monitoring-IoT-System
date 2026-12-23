@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **RMIS Remote Monitoring**.
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/rmis/) · [GitHub Wiki](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki) · [Discussions](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/discussions)
+[Project overview](https://docs.ditronix.net/projects/rmis/) · [GitHub Wiki](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki/Updates) · [Discussions](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Getting started
