@@ -409,7 +409,7 @@ void loop() {
     } else {
       Serial.println("Problem updating channel. HTTP error code " + String(UpdateErrorCode));
       Serial.println("Automatically Restarting ESP .... ");
-      ESP.restart();  
+      ESP.restart();
     }
 
   } else {
