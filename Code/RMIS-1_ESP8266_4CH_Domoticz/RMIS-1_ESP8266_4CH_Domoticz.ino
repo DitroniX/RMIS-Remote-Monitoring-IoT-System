@@ -187,14 +187,14 @@ void InitialiseTemperatureSensor() {
   {
     Serial.print("Connected to Digital Temperature Sensor MCP9808\t");
 
-    // Set Resolution 0.0625 �C 250 ms and Wake Up
+    // Set Resolution 0.0625 °C 250 ms and Wake Up
     TempSensor.setResolution(3);
 
     // Read PCB_Temp Sensor and Output
     //TempSensor.wake(); // Wake Up
     SensorRAW = TempSensor.readTempC();
     Serial.print("Test PCB Temp: ");
-    Serial.print(SensorRAW); Serial.println(" �C");
+    Serial.print(SensorRAW); Serial.println(" °C");
     //TempSensor.shutdown_wake(1); // Sleep Optional
   }
 }
@@ -384,7 +384,7 @@ void loop() {
   }
 
   if (Index_Temperature > 0) {
-    // Read PCB_Temp Sensor Temperature ºC and round to 1 decimal place
+    // Read PCB_Temp Sensor Temperature °C and round to 1 decimal place
     SensorRAW = TempSensor.readTempC();
     dtostrf (SensorRAW, 6, 1, SensorResult);
     sprintf (SensorResult, "%s", SensorResult);

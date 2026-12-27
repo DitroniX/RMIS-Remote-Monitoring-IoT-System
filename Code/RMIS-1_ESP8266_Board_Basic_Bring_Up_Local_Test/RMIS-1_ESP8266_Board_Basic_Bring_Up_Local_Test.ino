@@ -125,7 +125,7 @@ void setup() {
   {
     Serial.print("Successfully connected to Digital Temperature Sensor MCP9808\t");
 
-    // Set Resolution 0.0625Â°C 250 ms and Wake Up
+    // Set Resolution 0.0625°C 250 ms and Wake Up
     TempSensor.setResolution(1);
     
     // Read PCB_Temp Sensor and Output
